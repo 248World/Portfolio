@@ -1,0 +1,95 @@
+// Proper (not word-for-word) French. Technical terms, project names and personal names stay as they are.
+export default {
+  meta: {
+    title: 'Varney D. Fahnbulleh | Ingénieur en applications web et mobiles',
+    description: "Portfolio de Varney D. Fahnbulleh, diplômé en ingénierie des applications web et mobiles. Applications web, développement mobile et solutions logicielles concrètes.",
+  },
+  nav: {
+    home: 'Accueil', about: 'À propos', projects: 'Projets', skills: 'Compétences', education: 'Formation', contact: 'Contact',
+    menu: 'Menu', main: 'Principale', logo: 'Varney D. Fahnbulleh, accueil', language: 'Langue',
+    toLight: 'Passer en mode clair', toDark: 'Passer en mode sombre',
+  },
+  hero: {
+    iAm: 'Je suis',
+    roles: ['ingénieur en applications web et mobiles', 'designer UI/UX', "spécialiste en automatisation par l'IA", 'formateur'],
+    intro: "Je conçois des applications web et mobiles qui répondent à des besoins concrets. J'accorde de l'importance à des interfaces claires, à un code propre et à une technologie qui simplifie le quotidien.",
+    downloadCv: 'Télécharger mon CV',
+    contact: 'Me contacter',
+    photoAlt: 'Portrait de {name}',
+    photoHint: 'Ajoutez votre photo : public/portrait.jpg',
+    chips: ['Développement web', 'Applications mobiles', 'IA & automatisation'],
+    caption: ['EST Salé', 'Rabat, Maroc'],
+  },
+  about: {
+    eyebrow: 'À propos',
+    headRole: 'ingénieur en applications web et mobiles.',
+    statement: ["Un logiciel n'a de valeur que s'il rend les tâches du quotidien", 'plus simples', '.'],
+    p1: "Je m'appelle Varney, diplômé en ingénierie des applications web et mobiles de l'École Supérieure de Technologie de Salé, au sein de l'Université Mohammed V de Rabat. J'aime partir d'un problème réel et construire autour une solution simple et fiable.",
+    p2: "Le web, le mobile et le génie logiciel sont mon socle. L'intelligence artificielle, l'automatisation et la cybersécurité sont les domaines vers lesquels j'avance. J'apprends en construisant : un outil de devis, une application météo, un tableau d'affichage, et ce portfolio.",
+    close: "La meilleure façon de savoir comment je travaille, c'est de regarder ce que j'ai construit : poursuivez la lecture.",
+    focus: ['Développement web', "Développement d'applications mobiles", 'Génie logiciel', "Intelligence artificielle et automatisation", 'Cybersécurité', 'Technologie et innovation'],
+  },
+  projects: {
+    title: 'Projets en vedette',
+    head: ['Réalisations choisies,', 'conçues pour résoudre de vrais problèmes.'],
+    all: 'Tous',
+    choose: 'Choisir un projet', prev: 'Projet précédent', next: 'Projet suivant',
+    pause: 'Mettre le diaporama en pause', resume: 'Reprendre le diaporama',
+    github: 'GitHub', live: 'Démo en ligne', soon: 'bientôt disponible',
+    techTbd: 'Technologies à ajouter',
+    shot: "Capture d'écran de {name}",
+    placeholder: "Capture d'écran à ajouter : {path}",
+    soonLink: 'lien-du-projet-bientot-disponible',
+    items: {
+      'Estimation of Devis': {
+        category: 'Application web',
+        description: "Une application web pour préparer des devis et des estimations, avec accès par compte ou en invité, calculs automatiques, mise en page adaptative et export PDF ou impression.",
+      },
+      'Weather App': {
+        category: 'Application web',
+        description: "Une application météo qui présente les conditions actuelles et les prévisions dans une interface claire et facile à lire.",
+      },
+      'Basketball Scoreboard': {
+        category: 'Outil',
+        description: "Un tableau d'affichage numérique pour suivre le score d'un match de basket-ball.",
+      },
+      'Personal Portfolio': {
+        category: 'Site web',
+        description: 'Ce site : mon parcours, mes compétences techniques et mes projets réunis au même endroit.',
+      },
+    },
+  },
+      skills: {
+    title: 'Technologies et compétences',
+    head: ["Les outils avec lesquels je construis,", "et ceux que j'apprends."],
+    lead: "Outils et technologies que j'utilise pour concevoir des applications web et mobiles. Un contour en pointillés signifie que je suis encore en apprentissage.",
+    usedIn: 'Utilisé dans',
+    groups: { frontend: 'Frontend', backend: 'Backend et mobile', data: 'Bases de données et outils' },
+  },
+  education: {
+    title: 'Formation',
+    head: ['Là où je me suis formé,', "à l'EST Salé, Rabat."],
+    degree: 'Ingénierie des applications web et mobiles',
+    detail: 'Université Mohammed V de Rabat, Maroc',
+  },
+  experience: { title: 'Expérience' },
+  contact: {
+    title: 'Restons en contact',
+    head: ['Parlons-en,', 'de ce que vous voulez construire.'],
+    lead: "Un projet, une opportunité ou une question ? Envoyez-moi un message, je vous répondrai rapidement.",
+    name: 'Nom', email: 'E-mail', subject: 'Objet', message: 'Message',
+    send: 'Envoyer le message', sending: 'Envoi en cours…',
+    errors: {
+      name: 'Saisissez votre nom.',
+      email: 'Saisissez une adresse e-mail valide.',
+      subject: 'Saisissez un objet.',
+      message: 'Écrivez au moins 10 caractères.',
+    },
+    status: {
+      sent: 'Message envoyé. Merci, je vous répondrai bientôt.',
+      failed: "Le message n'a pas pu être envoyé. Réessayez ou écrivez-moi directement par e-mail.",
+      unconfigured: "Ce formulaire n'est pas encore connecté : rien n'a été envoyé. Écrivez-moi directement par e-mail.",
+    },
+  },
+  footer: { thanks: "Merci de votre visite. Construisons quelque chose d'utile.", top: 'Retour en haut' },
+}
