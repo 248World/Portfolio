@@ -4,10 +4,10 @@ export const profile = {
   title: 'Web & Mobile Applications Engineer',
   intro:
     'I build web and mobile applications that solve practical problems. I care about clear interfaces, clean code, and technology that makes everyday tasks easier.',
-  portrait: '/portrait.jpg', // e.g. '/portrait.webp' (put the file in /public)
-  email: 'your.email@example.com', // TODO: replace
+  portrait: `${import.meta.env.BASE_URL}portrait.jpg`, // e.g. '/portrait.webp' (put the file in /public)
+  email: 'varfahnbulleh@gmail.com', // TODO: replace
   github: 'https://github.com/248World',
-  linkedin: 'https://www.linkedin.com/in/your-profile', // TODO: replace
+  linkedin: 'https://www.linkedin.com/in/varneyd-fahnbulleh', // TODO: replace
 }
 
 export const sections = ['home', 'about', 'projects', 'experience', 'skills', 'contact']
