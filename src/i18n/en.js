@@ -34,7 +34,7 @@ export default {
     contact: 'Contact me',
     photoAlt: 'Portrait of {name}',
     photoHint: 'Add your photo: public/portrait.jpg',
-    chips: ['Web development', 'Mobile apps', 'AI & automation'],
+    chips: ['Web', 'Mobile', 'AI'],
     caption: ['EST Salé', 'Rabat, Morocco'],
   },
 
