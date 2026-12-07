@@ -1,17 +1,34 @@
+
 // English is the source language and the fallback for any missing key.
 export default {
   meta: {
     title: 'Varney D. Fahnbulleh | Web & Mobile Applications Engineer',
-    description: 'Portfolio of Varney D. Fahnbulleh, Web & Mobile Applications Engineering graduate. Web apps, mobile development and practical software solutions.',
+    description: 'Portfolio of Varney D. Fahnbulleh, Web & Mobile Applications Engineer. Web development, mobile applications, software engineering, and practical digital solutions.',
   },
+
   nav: {
-    home: 'Home', about: 'About', projects: 'Projects', skills: 'Skills', education: 'Education', contact: 'Contact',
-    menu: 'Menu', main: 'Main', logo: 'Varney D. Fahnbulleh, home', language: 'Language',
-    toLight: 'Switch to light mode', toDark: 'Switch to dark mode',
+    home: 'Home',
+    about: 'About',
+    projects: 'Projects',
+    skills: 'Skills',
+    experience: 'Experience',
+    contact: 'Contact',
+    menu: 'Menu',
+    main: 'Main',
+    logo: 'Varney D. Fahnbulleh, home',
+    language: 'Language',
+    toLight: 'Switch to light mode',
+    toDark: 'Switch to dark mode',
   },
+
   hero: {
     iAm: 'I am a',
-    roles: ['Web & Mobile Applications Engineer', 'UI/UX Designer', 'AI Automation Specialist', 'Trainer'],
+    roles: [
+      'Web & Mobile Applications Engineer',
+      'UI/UX Designer',
+      'AI Automation Specialist',
+      'Trainer',
+    ],
     intro: 'I build web and mobile applications that solve practical problems. I care about clear interfaces, clean code, and technology that makes everyday tasks easier.',
     downloadCv: 'Download my CV',
     contact: 'Contact me',
@@ -20,22 +37,41 @@ export default {
     chips: ['Web development', 'Mobile apps', 'AI & automation'],
     caption: ['EST Salé', 'Rabat, Morocco'],
   },
+
   about: {
     eyebrow: 'About',
     headRole: 'web & mobile applications engineer.',
-    statement: ['Software is only worth building when it makes everyday tasks', 'easier', '.'],
-    p1: 'I am Varney, a Web & Mobile Applications Engineering graduate from the École Supérieure de Technologie de Salé, part of Université Mohammed V de Rabat. I like to start from a real problem and build something simple and reliable around it.',
-    p2: 'Web, mobile, and software engineering are my foundation. Artificial intelligence, automation, and cybersecurity are where I am heading next. I keep learning by building: a quotation tool, a weather app, a scoreboard, and this portfolio.',
-    close: 'The best way to know how I work is to look at what I have built, so keep scrolling.',
-    focus: ['Web development', 'Mobile application development', 'Software engineering', 'Artificial intelligence and automation', 'Cybersecurity', 'Technology and innovation'],
+    statement: [
+      '"Software is only worth building when it makes everyday tasks',
+      'easier',
+      '."',
+    ],
+    p1: 'I am Varney, a Web & Mobile Applications Engineer passionate about building digital solutions that solve real-world problems. I enjoy turning ideas into functional applications with a focus on clean code, thoughtful design, and reliable performance.',
+    p2: 'My interests span web and mobile development, software engineering, artificial intelligence, and automation. I am also exploring cybersecurity, constantly expanding my skills and experimenting with new technologies to build better, smarter, and more secure digital experiences.',
+    close: 'I believe the best way to grow as an engineer is to keep learning, keep building, and never stop exploring. Take a look around to see what I do.',
+    focus: [
+      'Web development',
+      'Mobile application development',
+      'Software engineering',
+      'Artificial intelligence',
+      'Automation',
+      'Cybersecurity',
+      'Technology and innovation',
+    ],
   },
+
   projects: {
     title: 'Featured projects',
     head: ['Selected work,', 'built to solve real problems.'],
     all: 'All',
-    choose: 'Choose a project', prev: 'Previous project', next: 'Next project',
-    pause: 'Pause slideshow', resume: 'Resume slideshow',
-    github: 'GitHub', live: 'Live demo', soon: 'coming soon',
+    choose: 'Choose a project',
+    prev: 'Previous project',
+    next: 'Next project',
+    pause: 'Pause slideshow',
+    resume: 'Resume slideshow',
+    github: 'GitHub',
+    live: 'Live demo',
+    soon: 'coming soon',
     techTbd: 'Technologies to be added',
     shot: 'Screenshot of {name}',
     placeholder: 'Screenshot placeholder: add {path}',
@@ -59,26 +95,36 @@ export default {
       },
     },
   },
-     skills: {
+
+  skills: {
     title: 'Tech stack & skills',
     head: ['The tools I build with,', 'and the ones I am learning.'],
     lead: 'Tools and technologies I use to build web and mobile applications. A dashed outline means I am still learning it.',
     usedIn: 'Used in',
-    groups: { frontend: 'Frontend', backend: 'Backend & Mobile', data: 'Databases & Tools' },
+    groups: {
+      frontend: 'Frontend',
+      backend: 'Backend & Mobile',
+      data: 'Databases & Tools',
+    },
   },
-  education: {
-    title: 'Education',
-    head: ['Where I trained,', 'at EST Salé, Rabat.'],
-    degree: 'Web & Mobile Applications Engineering',
-    detail: 'Université Mohammed V de Rabat, Morocco',
+
+  experience: {
+    head: ['Internships,', 'and what I built during them.'],
+    built: 'Built during this internship',
+    soon: 'Internship details are coming soon.',
+    educationTitle: 'Education',
   },
-  experience: { title: 'Experience' },
+
   contact: {
     title: "Let's connect",
     head: ["Let's talk,", 'about what you need built.'],
     lead: 'Have a project, an opportunity, or a question? Send a message and I will get back to you.',
-    name: 'Name', email: 'Email', subject: 'Subject', message: 'Message',
-    send: 'Send message', sending: 'Sending…',
+    name: 'Name',
+    email: 'Email',
+    subject: 'Subject',
+    message: 'Message',
+    send: 'Send message',
+    sending: 'Sending…',
     errors: {
       name: 'Enter your name.',
       email: 'Enter a valid email address.',
@@ -91,5 +137,18 @@ export default {
       unconfigured: 'This form is not connected yet, so nothing was sent. Please email me directly.',
     },
   },
-  footer: { thanks: "Thanks for visiting. Let's build something useful.", top: 'Back to top' },
+
+  returnVisit: {
+
+    title: 'Welcome back!',
+    message: 'This is your {visit} visit to my portfolio. Do you have an internship or career opportunity for me? I would love to hear from you!',
+    cta: 'Get in touch',
+    dismiss: 'Maybe later',
+    close: 'Close welcome message',
+  },
+
+  footer: {
+    thanks: "Thanks for visiting. Let's build something useful.",
+    top: 'Back to top',
+  },
 }

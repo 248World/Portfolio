@@ -1,0 +1,167 @@
+
+.privacy-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(3, 15, 24, 0.72);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  animation: privacyFadeIn 0.25s ease both;
+}
+
+.privacy-modal {
+  position: relative;
+  width: min(780px, 100%);
+  max-height: min(85vh, 850px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(28px, 5vw, 52px);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: 0 25px 90px rgba(0, 0, 0, 0.3);
+  animation: privacySlideIn 0.3s ease both;
+  scrollbar-width: thin;
+}
+
+.privacy-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  margin: -12px -12px 12px 12px;
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 1.25rem;
+  cursor: pointer;
+  z-index: 2;
+  transition: 0.25s ease;
+}
+
+.privacy-close:hover {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+  transform: rotate(90deg);
+}
+
+.privacy-heading {
+  margin-bottom: 32px;
+}
+
+.privacy-kicker {
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  margin-bottom: 12px;
+}
+
+.privacy-heading h1 {
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  line-height: 1.15;
+  margin: 0 0 16px;
+}
+
+.privacy-intro {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 650px;
+}
+
+.privacy-updated {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.privacy-content {
+  display: grid;
+  gap: 24px;
+}
+
+.privacy-item h2 {
+  font-size: 1rem;
+  margin-bottom: 9px;
+  color: var(--accent);
+}
+
+.privacy-item p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.85;
+}
+
+.privacy-modal-footer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.privacy-modal-footer a {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.privacy-modal-footer a:hover {
+  text-decoration: underline;
+}
+
+.privacy-close:focus-visible,
+.privacy-modal-footer a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+@keyframes privacyFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes privacySlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .privacy-overlay {
+    padding: 10px;
+  }
+
+  .privacy-modal {
+    max-height: 92vh;
+    padding: 25px 20px;
+    border-radius: 18px;
+  }
+
+  .privacy-close {
+    margin: -8px -8px 10px 10px;
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .privacy-overlay,
+  .privacy-modal {
+    animation: none;
+  }
+}

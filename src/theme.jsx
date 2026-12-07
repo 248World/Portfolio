@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 
 const KEY = 'theme'
-const COLORS = { dark: '#07080b', light: '#f4f6fa' }
+const COLORS = { dark: '#061329', light: '#f4f1e8' }
 const Ctx = createContext(null)
 
 // index.html applies the saved theme before first paint; this reads it back so React starts in sync.

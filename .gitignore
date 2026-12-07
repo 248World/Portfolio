@@ -1,7 +1,37 @@
+﻿# Dependencies
 node_modules/
+**/node_modules/
+
+# Build output
 dist/
+**/dist/
+build/
+coverage/
+
+# Environment variables and secrets
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Vercel local configuration
+.vercel/
+**/.vercel/
+
+# Local test data and verification tokens
+test-*.json
+verify-response.json
+fourth-download-response.txt
+
+# Downloaded CV test files
+downloaded-cv.pdf
+cv-download-*.pdf
+
+# Logs
 *.log
-.DS_Store
+npm-debug.log*
+
+# Generated local project inventory
+project-structure.txt

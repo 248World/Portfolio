@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-cv-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {},
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "resend": "^6.0.0"
+  }
+}

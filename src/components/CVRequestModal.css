@@ -1,0 +1,415 @@
+/* =========================================
+   CV REQUEST MODAL
+   Rendered independently of the page layout
+========================================= */
+
+.cv-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+  min-height: 100dvh;
+
+  padding: 20px;
+  overflow-y: auto;
+
+  background: rgba(2, 17, 27, .76);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  animation: cv-backdrop-in 180ms ease both;
+}
+
+/* Modal container */
+
+.cv-modal {
+  position: relative;
+
+  width: min(100%, 540px);
+  max-height: min(90vh, 850px);
+  max-height: min(90dvh, 850px);
+
+  margin: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  padding: clamp(26px, 5vw, 42px);
+
+  border: 1px solid var(--line2);
+  border-radius: 22px;
+
+  background: var(--card);
+  color: var(--text);
+
+  box-shadow: 0 28px 90px rgba(0, 0, 0, .35);
+
+  animation: cv-modal-in 240ms ease both;
+}
+
+/* Close button */
+
+.cv-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+
+  display: grid;
+  place-items: center;
+
+  width: 38px;
+  height: 38px;
+
+  border: 1px solid var(--line);
+  border-radius: 50%;
+
+  background: transparent;
+  color: var(--text);
+
+  font-size: 18px;
+  cursor: pointer;
+
+  transition: background .2s ease, transform .2s ease;
+}
+
+.cv-modal-close:hover {
+  background: var(--soft2);
+  transform: rotate(90deg);
+}
+
+.cv-modal-close:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Heading */
+
+.cv-modal-kicker {
+  margin: 0 42px 10px 0;
+
+  color: var(--accent);
+
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.cv-modal h2 {
+  margin: 0 42px 10px 0;
+
+  font-family: var(--display);
+  font-size: clamp(1.65rem, 5vw, 2.15rem);
+  line-height: 1.12;
+}
+
+.cv-modal-intro,
+.cv-success > p {
+  margin: 0 0 25px;
+
+  color: var(--muted);
+  font-size: .95rem;
+  line-height: 1.65;
+}
+
+/* Form */
+
+.cv-request-form {
+  display: grid;
+  gap: 17px;
+}
+
+.cv-request-form > label:not(.cv-consent) {
+  display: grid;
+  gap: 7px;
+}
+
+.cv-request-form > label > span {
+  color: var(--text);
+
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+/* Inputs */
+
+.cv-request-form input:not([type="checkbox"]),
+.cv-request-form select {
+  width: 100%;
+  min-height: 49px;
+
+  padding: 12px 14px;
+
+  border: 1px solid var(--line2);
+  border-radius: 11px;
+
+  outline: none;
+
+  background: var(--bg);
+  color: var(--text);
+
+  font: inherit;
+  font-size: .92rem;
+
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.cv-request-form input:focus,
+.cv-request-form select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+.cv-request-form input::placeholder {
+  color: var(--muted);
+  opacity: .8;
+}
+
+.cv-request-form select {
+  cursor: pointer;
+}
+
+/* Privacy consent */
+
+.cv-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  color: var(--muted);
+
+  font-size: .83rem;
+  line-height: 1.55;
+}
+
+.cv-consent input {
+  flex: 0 0 auto;
+
+  width: 17px;
+  height: 17px;
+
+  margin-top: 3px;
+
+  accent-color: var(--accent);
+}
+
+.cv-consent a {
+  color: var(--accent);
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.cv-consent a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Submit and download buttons */
+
+.cv-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  width: 100%;
+  min-height: 50px;
+
+  padding: 13px 18px;
+
+  border: 0;
+  border-radius: 12px;
+
+  background: var(--cta-bg);
+  color: var(--cta-fg);
+
+  font: inherit;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition: transform .18s ease, filter .18s ease;
+}
+
+.cv-submit:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.cv-submit:disabled {
+  cursor: wait;
+  opacity: .7;
+}
+
+.cv-submit:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Error message */
+
+.cv-form-error {
+  padding: 11px 13px;
+
+  border: 1px solid var(--err);
+  border-radius: 10px;
+
+  color: var(--err);
+  font-size: .86rem;
+}
+
+/* Anti-spam field */
+
+.cv-honeypot {
+  position: absolute;
+  left: -10000px;
+
+  width: 1px;
+  height: 1px;
+
+  overflow: hidden;
+}
+
+/* Success state */
+
+.cv-success {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+
+  padding-block: 18px 4px;
+}
+
+.cv-success-icon {
+  display: grid;
+  place-items: center;
+
+  width: 52px;
+  height: 52px;
+
+  border-radius: 50%;
+
+  background: var(--soft2);
+  color: var(--ok);
+
+  font-size: 22px;
+}
+
+.cv-success h2 {
+  margin: 0;
+}
+
+.cv-success > p {
+  margin: 0;
+}
+
+/* Animations */
+
+@keyframes cv-backdrop-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes cv-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 520px) {
+  .cv-modal-backdrop {
+    align-items: center;
+    padding: 12px;
+  }
+
+  .cv-modal {
+    width: 100%;
+    max-height: 92vh;
+    max-height: 92dvh;
+
+    padding: 27px 20px 22px;
+    border-radius: 19px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .cv-modal-backdrop,
+  .cv-modal {
+    animation: none;
+  }
+
+  .cv-submit,
+  .cv-request-form input,
+  .cv-request-form select {
+    transition: none;
+  }
+}
+
+/* Verification code field */
+.cv-request-form input[name="verificationCode"] {
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: .45em;
+  font-variant-numeric: tabular-nums;
+}
+
+.cv-request-form input[name="verificationCode"]::placeholder {
+  letter-spacing: .45em;
+  opacity: .35;
+}
+
+/* Keep the download action consistent with the original submit button. */
+.cv-success .cv-submit {
+  appearance: none;
+}
+
+
+/* Privacy policy trigger inside the CV consent text */
+.cv-consent .cv-privacy-link {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.cv-consent .cv-privacy-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Keep the existing Privacy modal above the CV request modal. */
+.privacy-overlay {
+  z-index: 100000;
+}

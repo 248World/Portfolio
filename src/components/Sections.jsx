@@ -1,7 +1,7 @@
 import Reveal from './Reveal'
 import SectionHead from './SectionHead'
-import { education, profile } from '../data'
-import { stack, skillProjects, experience } from '../proof'
+import { profile } from '../data'
+import { stack, skillProjects } from '../proof'
 import { useI18n } from '../i18n'
 
 const asList = (v) => (Array.isArray(v) ? v : [])
@@ -33,38 +33,6 @@ export function About() {
           ))}
         </div>
       </Reveal>
-    </section>
-  )
-}
-
-export function Education() {
-  const { t } = useI18n()
-  const head = t('education.head', undefined, ['', ''])
-  return (
-    <section id="education" className="section wrap">
-      <SectionHead eyebrow={t('nav.education')} title={head[0]} dim={head[1]} />
-      <div className="bento-grid">
-        {education.map((e) => (
-          <Reveal key={e.title} className="bento s12">
-            <h3>{t('education.degree', undefined, e.title)}</h3>
-            <p className="muted">{e.place}<br />{t('education.detail', undefined, e.detail)}</p>
-          </Reveal>
-        ))}
-        {experience.length > 0 && (
-          <Reveal delay={0.1} className="bento s12">
-            <h3 className="sub">{t('experience.title')}</h3>
-            <ul className="timeline">
-              {experience.map((x) => (
-                <li key={x.role + x.company}>
-                  <h3>{x.role}</h3>
-                  <p className="muted">{x.company} · {x.period}</p>
-                  {x.summary && <p>{x.summary}</p>}
-                </li>
-              ))}
-            </ul>
-          </Reveal>
-        )}
-      </div>
     </section>
   )
 }
