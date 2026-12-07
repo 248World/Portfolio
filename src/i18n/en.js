@@ -30,7 +30,6 @@ export default {
       'Trainer',
     ],
     intro: 'I build web and mobile applications that solve practical problems. I care about clear interfaces, clean code, and technology that makes everyday tasks easier.',
-    downloadCv: 'Download my CV',
     contact: 'Contact me',
     photoAlt: 'Portrait of {name}',
     photoHint: 'Add your photo: public/portrait.jpg',

@@ -1,4 +1,4 @@
-﻿name: Deploy Portfolio to GitHub Pages
+name: Deploy Portfolio to GitHub Pages
 
 on:
   push:
@@ -32,8 +32,6 @@ jobs:
         run: npm ci
 
       - name: Build
-        env:
-          VITE_CV_API_BASE_URL: https://portfolio-cv-backend-rose.vercel.app
         run: npm run build
 
       - name: Upload artifact

@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from 'react'
 import Lenis from 'lenis'
 import { motion, useScroll, useSpring } from 'framer-motion'
@@ -106,12 +107,6 @@ export default function App() {
       }
     }
 
-    // The CV request modal uses this event to open the existing Privacy modal.
-    // No URL change or page reload is needed.
-    const handleOpenPrivacy = () => {
-      setPrivacyOpen(true)
-    }
-
     const handlePopState = () => {
       const id = getSectionFromPath(window.location.pathname)
       scrollToSection(id, false)
@@ -187,10 +182,6 @@ export default function App() {
       'portfolio:navigate',
       handleNavigationEvent
     )
-    window.addEventListener(
-      'portfolio:open-privacy',
-      handleOpenPrivacy
-    )
     window.addEventListener('popstate', handlePopState)
     window.addEventListener('scroll', handleScroll, {
       passive: true,
@@ -226,10 +217,6 @@ export default function App() {
       window.removeEventListener(
         'portfolio:navigate',
         handleNavigationEvent
-      )
-      window.removeEventListener(
-        'portfolio:open-privacy',
-        handleOpenPrivacy
       )
       window.removeEventListener('popstate', handlePopState)
       window.removeEventListener('scroll', handleScroll)

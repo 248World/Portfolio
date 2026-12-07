@@ -9,7 +9,6 @@ import {
 
 import { profile } from '../data'
 import { useI18n } from '../i18n'
-import CVRequestModal from './CVRequestModal'
 
 const ROLE_MS = 5000
 
@@ -178,11 +177,7 @@ export default function Hero() {
   )
 
   const ref = useRef(null)
-
   const reduce = useReducedMotion()
-
-  // Controls the CV request form.
-  const [showCVModal, setShowCVModal] = useState(false)
 
   const { scrollYProgress } = useScroll({
     target: ref,
@@ -331,19 +326,17 @@ export default function Hero() {
           {...enter(1.65)}
           className="hero-actions"
         >
-          {/* Opens the CV request form */}
-          <button
-            type="button"
+          <a
             className="cta cta-primary"
-            onClick={() => setShowCVModal(true)}
+            href="#projects"
           >
-            <span>{t('hero.downloadCv')}</span>
+            <span>See my projects</span>
 
             <i
-              className="fa-solid fa-download"
+              className="fa-solid fa-arrow-right"
               aria-hidden="true"
             />
-          </button>
+          </a>
 
           <a
             className="cta cta-secondary"
@@ -379,13 +372,6 @@ export default function Hero() {
           </span>
         </motion.div>
       </motion.div>
-
-      {/* CV request modal */}
-      {showCVModal && (
-        <CVRequestModal
-          onClose={() => setShowCVModal(false)}
-        />
-      )}
 
     </section>
   )
