@@ -30,6 +30,7 @@ export default {
       'Formateur',
     ],
     intro: "Je développe des applications web et mobiles qui répondent à des besoins concrets. J'accorde une grande importance à la clarté des interfaces, à la qualité du code et aux technologies qui simplifient le quotidien.",
+    projects: 'Découvrir mes projets',
     contact: 'Me contacter',
     photoAlt: 'Portrait de {name}',
     photoHint: 'Ajoutez votre photo : public/portrait.jpg',

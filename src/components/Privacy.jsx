@@ -1,4 +1,3 @@
-
 import { useEffect } from 'react'
 import { useI18n } from '../i18n'
 import './Privacy.css'
@@ -7,45 +6,41 @@ const POLICY = {
   en: {
     title: 'Privacy & Data Protection',
     intro:
-      'Your privacy matters. This policy explains what information may be collected when you visit this website, how it is used, and what rights you have.',
-    updated: 'Last updated: 2 December 2026',
+      'Your privacy matters. This policy explains what information may be collected when you use this website, how it is used, and what choices and rights you have.',
+    updated: 'Last updated: 7 December 2026',
     close: 'Close privacy policy',
     sections: [
       {
-        title: '1. Forms and personal information',
-        text: 'The contact form may collect your name, email address, company or organisation, reason for contacting me, and message. This information is used only to respond to your enquiry and communicate with you. Your personal information is never sold or shared with unrelated third parties for their own marketing purposes. Web3Forms may process form submissions to deliver them to my email address.',
+        title: '1. Contact form and personal information',
+        text: 'If you contact me through the website form, you may provide your name, email address, subject, and message. This information is used to read and respond to your enquiry and communicate with you. Please avoid including sensitive personal information in your message. The form is processed through Formspree, which may process submitted information to provide its form-handling service.',
       },
       {
-        title: '2. Email communication',
-        text: 'To help prevent fake or invalid email addresses, the domain of an email address may be checked through a public DNS service, such as Google or Cloudflare. A confirmation or thank-you email may also be sent through EmailJS.',
+        title: '2. Data storage and retention',
+        text: 'I aim to retain personal information only for as long as it is needed to handle your enquiry and maintain the resulting communication. I aim to delete personal information under my control no later than 12 months after the last exchange, unless a longer period is required for a legitimate legal purpose. Formspree and other service providers may retain information in accordance with their own policies and retention practices.',
       },
       {
-        title: '3. Data storage and retention',
-        text: 'Form information is used only for the purposes described in this policy. I aim to delete personal information no later than 12 months after the last exchange. Some information may remain temporarily in the systems of the services used to process forms and emails, according to their own retention policies.',
+        title: '3. Information stored on your device',
+        text: 'This website stores certain preferences in your browser, including your selected theme (light or dark) and preferred language. It also uses browser storage to maintain a local visit counter and to avoid counting multiple visits within the same browser session. The visit counter is stored on your device.',
       },
       {
-        title: '4. Website analytics and visit notifications',
-        text: 'This website uses GoatCounter for anonymous audience measurement. No advertising cookies or behavioural advertising profiles are used. I may receive email alerts about new and returning visits. These alerts may include the visit date, traffic source, and device type. Identifying information is collected only when you voluntarily provide it, for example through the contact form.',
+        title: '4. Third-party services',
+        text: 'The contact form uses Formspree to receive and deliver submissions. When you submit the form, the information you provide is handled by Formspree as part of that service. Its own privacy policy and retention practices also apply. This website does not currently integrate third-party audience analytics, email verification through public DNS services, or email notification services for visitor tracking.',
       },
       {
-        title: '5. Information stored on your device',
-        text: 'This website may store your selected theme (light or dark), preferred language, and the number of visits recorded within the last 30 days.',
+        title: '5. Sharing of personal information',
+        text: 'I do not sell your personal information or share it with unrelated organisations for their own marketing purposes. Information may be processed by Formspree when necessary to operate the contact form. I do not use information submitted through the form for unrelated purposes.',
       },
       {
-        title: '6. Sharing and third-party services',
-        text: 'Your personal information is not sold. It is not shared with unrelated organisations for their own marketing purposes. Services such as Web3Forms, EmailJS, GoatCounter, and public DNS providers may process technical or submitted information when necessary to provide their respective features.',
+        title: '6. Your privacy rights',
+        text: 'You may contact me to request access to personal information you have provided, ask for inaccurate information to be corrected, or request its deletion. These requests may be subject to applicable legal requirements and information retained by service providers under their own policies. Contact me at varfahnbulleh@gmail.com.',
       },
       {
-        title: '7. Your privacy rights',
-        text: 'You may request access to your personal information, ask for inaccurate information to be corrected, or request deletion of your information. Contact me at varfahnbulleh@gmail.com.',
+        title: '7. Website content and intellectual property',
+        text: 'The texts, photographs, documents, graphics, design elements, and other original content published on this website belong to Varney D. Fahnbulleh unless otherwise stated. Reproduction, redistribution, modification, or use without prior permission is prohibited, except where permitted by applicable law.',
       },
       {
-        title: '8. Website content and intellectual property',
-        text: 'The texts, photographs, documents, graphics, design elements, and other original content published on this website belong to Varney D. Fahnbulleh unless otherwise stated. Reproduction, redistribution, modification, or use without prior permission is prohibited.',
-      },
-      {
-        title: '9. Contact',
-        text: 'For questions about this Privacy Policy or how your information is handled, contact varfahnbulleh@gmail.com.',
+        title: '8. Contact',
+        text: 'For questions about this Privacy Policy or how your information is handled, contact me at varfahnbulleh@gmail.com.',
       },
     ],
   },
@@ -53,45 +48,41 @@ const POLICY = {
   fr: {
     title: 'Confidentialité et protection des données',
     intro:
-      'Le respect de votre vie privée est important. Cette politique explique quelles informations peuvent être collectées lors de votre visite, comment elles sont utilisées et quels sont vos droits.',
-    updated: 'Dernière mise à jour : 2 décembre 2026',
+      'Le respect de votre vie privée est important. Cette politique explique quelles informations peuvent être recueillies lorsque vous utilisez ce site, comment elles sont utilisées ainsi que vos choix et vos droits.',
+    updated: 'Dernière mise à jour : 7 décembre 2026',
     close: 'Fermer la politique de confidentialité',
     sections: [
       {
-        title: '1. Formulaires et informations personnelles',
-        text: 'Le formulaire de contact peut recueillir votre nom, votre adresse e-mail, votre entreprise ou organisation, le motif de votre demande et votre message. Ces informations sont utilisées uniquement pour répondre à votre demande et communiquer avec vous. Vos données personnelles ne sont jamais vendues ni communiquées à des tiers sans rapport avec ces finalités à des fins de marketing. Web3Forms peut traiter les soumissions afin de les transmettre à mon adresse e-mail.',
+        title: '1. Formulaire de contact et informations personnelles',
+        text: 'Si vous me contactez au moyen du formulaire du site, vous pouvez fournir votre nom, votre adresse e-mail, l’objet de votre message et son contenu. Ces informations servent à prendre connaissance de votre demande, à y répondre et à communiquer avec vous. Évitez d’inclure des informations personnelles sensibles dans votre message. Le formulaire est traité par Formspree, qui peut traiter les informations transmises afin de fournir son service de gestion des formulaires.',
       },
       {
-        title: '2. Communication par e-mail',
-        text: 'Afin de limiter les adresses e-mail fausses ou invalides, le domaine d’une adresse e-mail peut être vérifié à l’aide d’un service DNS public, tel que Google ou Cloudflare. Un e-mail de confirmation ou de remerciement peut également être envoyé via EmailJS.',
+        title: '2. Stockage et durée de conservation',
+        text: 'Je m’efforce de conserver les informations personnelles uniquement pendant la durée nécessaire au traitement de votre demande et aux échanges qui en découlent. Je vise à supprimer les informations personnelles sous mon contrôle au plus tard 12 mois après le dernier échange, sauf si une durée plus longue est nécessaire pour une obligation légale légitime. Formspree et les autres prestataires peuvent conserver certaines informations conformément à leurs propres politiques et pratiques de conservation.',
       },
       {
-        title: '3. Stockage et durée de conservation',
-        text: 'Les informations transmises via le formulaire sont utilisées uniquement aux fins décrites dans cette politique. Je m’engage à supprimer les données personnelles au plus tard 12 mois après le dernier échange. Certains prestataires peuvent conserver temporairement des informations selon leurs propres règles.',
+        title: '3. Informations stockées sur votre appareil',
+        text: 'Ce site enregistre certaines préférences dans votre navigateur, notamment le thème choisi (clair ou sombre) et la langue préférée. Il utilise également le stockage du navigateur pour conserver un compteur local de visites et éviter de compter plusieurs visites au cours d’une même session. Le compteur de visites est stocké sur votre appareil.',
       },
       {
-        title: '4. Statistiques et notifications de visite',
-        text: 'Ce site utilise GoatCounter pour mesurer anonymement son audience. Aucun cookie publicitaire ni profilage à des fins publicitaires n’est utilisé. Je peux recevoir des alertes par e-mail concernant les nouvelles visites et les visites répétées, avec la date, la source du trafic et le type d’appareil. Les informations permettant de vous identifier sont recueillies uniquement lorsque vous les fournissez volontairement, par exemple via le formulaire de contact.',
+        title: '4. Services tiers',
+        text: 'Le formulaire de contact utilise Formspree pour recevoir et transmettre les messages. Lorsque vous soumettez le formulaire, les informations fournies sont traitées par Formspree dans le cadre de ce service. Sa propre politique de confidentialité et ses pratiques de conservation s’appliquent également. Ce site n’intègre actuellement aucun service tiers de mesure d’audience, de vérification des e-mails par DNS public ou de notification par e-mail du suivi des visiteurs.',
       },
       {
-        title: '5. Informations stockées sur votre appareil',
-        text: 'Ce site peut enregistrer votre thème préféré (clair ou sombre), votre langue préférée et le nombre de visites enregistrées au cours des 30 derniers jours.',
+        title: '5. Partage des informations personnelles',
+        text: 'Je ne vends pas vos informations personnelles et ne les communique pas à des organisations sans rapport avec votre demande à des fins de marketing. Formspree peut traiter certaines informations lorsque cela est nécessaire au fonctionnement du formulaire de contact. Les informations transmises ne sont pas utilisées à des fins sans rapport avec votre demande.',
       },
       {
-        title: '6. Partage et services tiers',
-        text: 'Vos données personnelles ne sont pas vendues ni communiquées à des organisations sans rapport avec votre demande à des fins de marketing. Web3Forms, EmailJS, GoatCounter et les fournisseurs DNS publics peuvent traiter des informations techniques ou les données transmises lorsque cela est nécessaire à leurs fonctionnalités.',
+        title: '6. Vos droits',
+        text: 'Vous pouvez me contacter pour demander l’accès aux informations personnelles que vous avez fournies, faire rectifier des informations inexactes ou demander leur suppression. Ces demandes peuvent être soumises aux obligations légales applicables et aux informations conservées par les prestataires selon leurs propres politiques. Contactez-moi à l’adresse varfahnbulleh@gmail.com.',
       },
       {
-        title: '7. Vos droits',
-        text: 'Vous pouvez demander l’accès à vos informations personnelles, la rectification des informations inexactes ou la suppression de vos données. Pour exercer ces droits, contactez-moi à varfahnbulleh@gmail.com.',
+        title: '7. Contenu du site et propriété intellectuelle',
+        text: 'Les textes, photographies, documents, éléments graphiques, éléments de design et autres contenus originaux publiés sur ce site appartiennent à Varney D. Fahnbulleh, sauf indication contraire. Toute reproduction, redistribution, modification ou utilisation sans autorisation préalable est interdite, sauf dans les cas autorisés par la loi applicable.',
       },
       {
-        title: '8. Contenu du site et propriété intellectuelle',
-        text: 'Les textes, photographies, documents, éléments graphiques et autres contenus originaux publiés sur ce site appartiennent à Varney D. Fahnbulleh, sauf indication contraire. Toute reproduction, redistribution, modification ou utilisation sans autorisation préalable est interdite.',
-      },
-      {
-        title: '9. Contact',
-        text: 'Pour toute question concernant cette politique de confidentialité ou le traitement de vos informations, contactez-moi à varfahnbulleh@gmail.com.',
+        title: '8. Contact',
+        text: 'Pour toute question concernant cette politique de confidentialité ou le traitement de vos informations, contactez-moi à l’adresse varfahnbulleh@gmail.com.',
       },
     ],
   },

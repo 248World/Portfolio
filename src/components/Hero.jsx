@@ -330,7 +330,7 @@ export default function Hero() {
             className="cta cta-primary"
             href="#projects"
           >
-            <span>See my projects</span>
+            <span>{t('hero.projects')}</span>
 
             <i
               className="fa-solid fa-arrow-right"

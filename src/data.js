@@ -6,10 +6,10 @@ export const profile = {
   title: 'Web & Mobile Applications Engineer',
   intro:
     'I build web and mobile applications that solve practical problems. I care about clear interfaces, clean code, and technology that makes everyday tasks easier.',
-  portrait: asset('portrait.jpg'),
+  portrait: asset('portrait.jpeg'),
   email: 'varfahnbulleh@gmail.com',
   github: 'https://github.com/248World',
-  linkedin: 'https://www.linkedin.com/in/your-profile',
+  linkedin: 'https://www.linkedin.com/in/varney-d-fahnbulleh-784449281',
 }
 
 export const sections = [
