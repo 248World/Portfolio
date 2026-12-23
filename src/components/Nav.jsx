@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from 'react'
 import { useI18n } from '../i18n'
 import { useTheme } from '../theme'
@@ -90,7 +89,7 @@ export default function Nav() {
               key={language.code}
               lang={language.code}
               aria-pressed={lang === language.code}
-              aria-label={language.name}
+              aria-label={`${language.label}, ${language.name}`}
               title={language.name}
               onClick={() => setLang(language.code)}
             >
