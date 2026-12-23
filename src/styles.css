@@ -2330,3 +2330,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible,
 .proj-grid { position: relative; }
 .pcard { position: relative; }
 .hero-name h1 { line-height: 1.3; }
+
+/* -------------------- Contrast fixes -------------------- */
+:root[data-theme="light"] { --accent: #A8431C; --gold: #B4491F; --grey: #5C5E5B; --muted: #5C5E5B; }
+:root[data-theme="light"] .cta-primary { --cta-fg: #FFFFFF; }
+:root[data-theme="light"] .plinks .off { color: #5C5E5B; opacity: 1; }
+.tbadge { box-shadow: inset 0 0 0 100px rgba(0, 0, 0, .35); }
+:root[data-theme="light"] .cta-primary { --cta-hover: #8F3614; }
