@@ -17,7 +17,7 @@ export default defineConfig(({ command }) => ({
     githubPagesFallback,
   ],
 
-  base: command === 'serve' ? '/' : '/Portfolio/',
+  base: '/',
 
   // Local frontend requests to /api are forwarded to the Vercel dev server.
   server: {
