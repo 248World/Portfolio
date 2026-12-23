@@ -42,52 +42,13 @@ function Letters({ text, offset, tint }) {
   )
 }
 
-/* ---------- Animated split name line ---------- */
-function SplitLine({ text, offset, tint, progress, dist }) {
-  const left = useTransform(
-    progress,
-    [0, 0.8],
-    ['0vw', `${-dist}vw`]
-  )
-
-  const right = useTransform(
-    progress,
-    [0, 0.8],
-    ['0vw', `${dist}vw`]
-  )
-
-  const seam = useTransform(
-    progress,
-    [0, 0.15],
-    [0, 1]
-  )
-
+/* ---------- Name line ---------- */
+function SplitLine({ text, offset, tint }) {
   return (
     <span className="line">
-      <motion.span
-        className="half hl"
-        style={{ x: left }}
-        aria-hidden="true"
-      >
+      <span className="half" aria-hidden="true">
         <Letters text={text} offset={offset} tint={tint} />
-      </motion.span>
-
-      <motion.span
-        className="half hr"
-        style={{ x: right }}
-        aria-hidden="true"
-      >
-        <Letters text={text} offset={offset} tint={tint} />
-      </motion.span>
-
-      <motion.i
-        className="seam"
-        style={{
-          scaleY: seam,
-          opacity: seam,
-        }}
-        aria-hidden="true"
-      />
+      </span>
     </span>
   )
 }
@@ -202,8 +163,6 @@ export default function Hero() {
     [1, 0]
   )
 
-  const dist = reduce ? 5 : 16
-
   const enter = (delay) => (
     reduce
       ? {}
@@ -239,16 +198,12 @@ export default function Hero() {
           <SplitLine
             text="Varney D."
             offset={0}
-            progress={scrollYProgress}
-            dist={dist}
           />
 
           <SplitLine
             text="Fahnbulleh"
             offset={9}
             tint
-            progress={scrollYProgress}
-            dist={dist}
           />
         </motion.h1>
       </motion.div>
