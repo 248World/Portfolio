@@ -1,4 +1,3 @@
-
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import SectionHead from './SectionHead'
@@ -208,7 +207,8 @@ export default function Projects() {
     : projects.filter((p) => p.category === filter)
 
   const pageCount = Math.ceil(shown.length / perView)
-  const hasSlides = shown.length > perView
+  // Phones show a plain vertical list: no sliding or auto-advance.
+  const hasSlides = perView > 1 && shown.length > perView
 
   // Responsive layout: 4 desktop, 2 tablet, 1 phone.
   useEffect(() => {
@@ -267,7 +267,7 @@ export default function Projects() {
 
   // Automatically advance only when the carousel is not paused,
   // held, or displaying a video modal.
-  const auto = !reduce && !paused && !held && !videoProject && pageCount > 1
+  const auto = !reduce && !paused && !held && !videoProject && hasSlides
 
   useEffect(() => {
     if (!auto) return
@@ -303,7 +303,13 @@ export default function Projects() {
       window.setTimeout(() => setFlash(null), 1800)
 
       window.setTimeout(() => {
-        goTo(Math.floor(projectIndex / perView))
+        if (perView === 1) {
+          gridRef.current
+            ?.querySelectorAll('.pcard')[projectIndex]
+            ?.scrollIntoView({ block: 'center' })
+        } else {
+          goTo(Math.floor(projectIndex / perView))
+        }
       }, 100)
     }
 
