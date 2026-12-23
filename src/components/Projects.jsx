@@ -49,7 +49,7 @@ function Shot({ p }) {
         href={href}
         target="_blank"
         rel="noreferrer"
-        aria-label={p.name}
+        aria-label={`${url}, ${p.name}`}
       >
         {frame}
       </a>
