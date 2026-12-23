@@ -2276,14 +2276,25 @@ svg {
   }
 }
 
-/* Phones: stack project cards instead of sliding them. */
+/* Phones: two project cards per row, no sliding. */
 @media (max-width: 640px) {
   .proj-grid {
-    flex-direction: column;
-    gap: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem .75rem;
     overflow: visible;
     scroll-snap-type: none;
   }
 
-  .proj-grid .pcard { flex: 0 0 auto; }
+  .proj-grid .pcard { gap: .6rem; }
+  .proj-grid .mini { border-radius: 10px; }
+  .proj-grid .mini-bar { gap: .35rem; padding: .3rem .4rem; }
+  .proj-grid .mini-dots { display: none; }
+  .proj-grid .mini-url { padding: .05rem .4rem; font-size: .55rem; }
+  .proj-grid .pbody { min-width: 0; overflow-wrap: anywhere; }
+  .proj-grid .pbody h3 { font-size: 1rem; }
+  .proj-grid .pbody p { font-size: .78rem; -webkit-line-clamp: 3; }
+  .proj-grid .pbody li { font-size: .65rem; }
+  .proj-grid .pbody a,
+  .proj-grid .pbody button { font-size: .72rem; }
 }
